@@ -1,0 +1,4 @@
+# Instructions for Claude working in this repo; the rest of .claude stays local.
+/.claude/*
+!/.claude/rules/
+!/.claude/skills/
